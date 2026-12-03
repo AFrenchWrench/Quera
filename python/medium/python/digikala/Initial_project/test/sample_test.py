@@ -2,8 +2,8 @@ import unittest
 from datetime import datetime
 import sys
 sys.path.append('../Initial_project')
-from models import User, Product, Comment
-from store import Store
+from python.medium.python.digikala.Initial_project.models import User, Product, Comment
+from python.medium.python.digikala.Initial_project.store import Store
 
 
 class TestAll(unittest.TestCase):

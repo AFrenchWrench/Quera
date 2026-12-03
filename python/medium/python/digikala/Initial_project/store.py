@@ -1,6 +1,6 @@
 # link https://quera.org/problemset/21206
 
-from models import Product, User
+from python.medium.python.digikala.Initial_project.models import Product, User
 
 
 class Store:
